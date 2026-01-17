@@ -168,6 +168,8 @@ section {
     padding : 0;
 }
 .image-area img {
+    max-width: 520px;
+    margin: 0 auto;
     width: 100%;
     height: auto;
     display: block;
@@ -382,3 +384,4 @@ section {
         padding: 0 10px;
     }
 }
+
