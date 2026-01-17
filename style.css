@@ -357,10 +357,10 @@ section {
         gap: 32px;
     }
     .image-area {
-        width: 40%;
+        width: 50%;
     }
     .text-area {
-        width: 60%;
+        width: 50%;
     }
 }
 @media (max-width: 768px) {
@@ -384,4 +384,5 @@ section {
         padding: 0 10px;
     }
 }
+
 
